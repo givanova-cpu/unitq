@@ -1,0 +1,10 @@
+node_modules/
+reports/
+.env
+*.env.local
+
+# Saved Okta auth state – contains session tokens, never commit
+.auth/
+
+playwright-report/
+test-results/
